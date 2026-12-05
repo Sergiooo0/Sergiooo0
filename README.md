@@ -16,13 +16,13 @@
 
 | <img width="1000"><br><p align="center">Language | <img width="1000" height="1"><br><p align="center">Bytes | <img width="1000" height="1"><br><p align="center">Percentage |
 |:----------|:----------:|----------:|
-| [TypeScript](https://github.com/search?q=user:Sergiooo0+language:TypeScript) | 239.7 MB | 92.40% |
-| [Python](https://github.com/search?q=user:Sergiooo0+language:Python) | 8.8 MB | 3.39% |
+| [TypeScript](https://github.com/search?q=user:Sergiooo0+language:TypeScript) | 240.9 MB | 92.43% |
+| [Python](https://github.com/search?q=user:Sergiooo0+language:Python) | 8.8 MB | 3.37% |
 | [CSS](https://github.com/search?q=user:Sergiooo0+language:CSS) | 3.6 MB | 1.38% |
 | [C++](https://github.com/search?q=user:Sergiooo0+language:C++) | 1.8 MB | 0.68% |
-| [Rust](https://github.com/search?q=user:Sergiooo0+language:Rust) | 1.6 MB | 0.62% |
+| [Rust](https://github.com/search?q=user:Sergiooo0+language:Rust) | 1.6 MB | 0.61% |
 | [JavaScript](https://github.com/search?q=user:Sergiooo0+language:JavaScript) | 1.1 MB | 0.43% |
-| [HTML](https://github.com/search?q=user:Sergiooo0+language:HTML) | 704.8 kB | 0.27% |
+| [HTML](https://github.com/search?q=user:Sergiooo0+language:HTML) | 704.8 kB | 0.26% |
 | [Jupyter Notebook](https://github.com/search?q=user:Sergiooo0+language:Jupyter Notebook) | 581.4 kB | 0.22% |
 | [Inno Setup](https://github.com/search?q=user:Sergiooo0+language:Inno Setup) | 375.7 kB | 0.14% |
 | [Java](https://github.com/search?q=user:Sergiooo0+language:Java) | 374.6 kB | 0.14% |
@@ -34,7 +34,6 @@
 | [CLIPS](https://github.com/search?q=user:Sergiooo0+language:CLIPS) | 37.4 kB | 0.01% |
 | [Turtle](https://github.com/search?q=user:Sergiooo0+language:Turtle) | 17.8 kB | 0.01% |
 | [CMake](https://github.com/search?q=user:Sergiooo0+language:CMake) | 15.1 kB | 0.01% |
-| [Tree-sitter Query](https://github.com/search?q=user:Sergiooo0+language:Tree-sitter Query) | 13.9 kB | 0.01% |
 | [SPARQL](https://github.com/search?q=user:Sergiooo0+language:SPARQL) | 11.4 kB | 0.00% |
 | [SCSS](https://github.com/search?q=user:Sergiooo0+language:SCSS) | 6.6 kB | 0.00% |
 | [Dockerfile](https://github.com/search?q=user:Sergiooo0+language:Dockerfile) | 4.5 kB | 0.00% |
@@ -69,13 +68,13 @@
 | [JSON](https://github.com/search?q=user:Sergiooo0+language:JSON) | 143.0 B | 0.00% |
 | [Procfile](https://github.com/search?q=user:Sergiooo0+language:Procfile) | 22.0 B | 0.00% |
 | [Hack](https://github.com/search?q=user:Sergiooo0+language:Hack) | 16.0 B | 0.00% |
-| Total | 259.5 MB | 100.00% |
+| Total | 260.7 MB | 100.00% |
 
 ## Repositories
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [Sergiooo0](https://github.com/Sergiooo0/Sergiooo0) | 311 |
+| [Sergiooo0](https://github.com/Sergiooo0/Sergiooo0) | 312 |
 | [PIC-java-components](https://github.com/Sergiooo0/PIC-java-components) | 56 |
 | [PIC-python-components](https://github.com/Sergiooo0/PIC-python-components) | 44 |
 | [PIC-book-exercises](https://github.com/Sergiooo0/PIC-book-exercises) | 33 |
@@ -100,7 +99,7 @@
 | [pyslam](https://github.com/Sergiooo0/pyslam) | 1 |
 | [ultralytics](https://github.com/Sergiooo0/ultralytics) | 0 |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 0 |
-| Total | 708 |
+| Total | 709 |
 
 ## Collaborators
 
