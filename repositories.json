@@ -6,8 +6,8 @@
     "userIssues": 0,
     "pullRequests": 0,
     "userPullRequests": 0,
-    "commits": 399,
-    "userCommits": 314,
+    "commits": 400,
+    "userCommits": 315,
     "languages": {
       "Python": 20481
     },
@@ -97,27 +97,6 @@
       "116091929": "usbt0p"
     }
   },
-  "https://github.com/SantiagoRR2004/WSEM": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 0,
-    "userPullRequests": 0,
-    "commits": 143,
-    "userCommits": 28,
-    "languages": {
-      "Java": 78468,
-      "Turtle": 18238,
-      "SPARQL": 11649,
-      "Shell": 1267
-    },
-    "contributors": {
-      "114857078": "SantiagoRR2004",
-      "65916846": "actions-user",
-      "66303056": "mfgavilanes"
-    }
-  },
   "https://github.com/Sergiooo0/Bocobot-Tournament-WebPage": {
     "stars": 9,
     "forks": 1,
@@ -194,14 +173,14 @@
   "https://github.com/SantiagoRR2004/MITEX-Steam": {
     "stars": 0,
     "forks": 0,
-    "issues": 0,
+    "issues": 2,
     "userIssues": 0,
-    "pullRequests": 0,
+    "pullRequests": 1,
     "userPullRequests": 0,
-    "commits": 67,
+    "commits": 69,
     "userCommits": 16,
     "languages": {
-      "Python": 69782,
+      "Python": 69832,
       "Shell": 450,
       "JSON": 143
     },
@@ -370,7 +349,7 @@
     "userIssues": 0,
     "pullRequests": 2,
     "userPullRequests": 0,
-    "commits": 2008,
+    "commits": 2009,
     "userCommits": 1,
     "languages": {
       "Python": 23541,
@@ -1194,18 +1173,18 @@
     }
   },
   "https://github.com/microsoft/vscode": {
-    "stars": 195765,
-    "forks": 43892,
-    "issues": 260708,
+    "stars": 195786,
+    "forks": 44307,
+    "issues": 260827,
     "userIssues": 1,
-    "pullRequests": 74856,
+    "pullRequests": 74970,
     "userPullRequests": 0,
-    "commits": 173396,
+    "commits": 173470,
     "userCommits": 0,
     "languages": {
-      "TypeScript": 253527350,
-      "CSS": 3776672,
-      "Rust": 1745951,
+      "TypeScript": 254160943,
+      "CSS": 3789123,
+      "Rust": 1750373,
       "JavaScript": 1160549,
       "HTML": 709458,
       "Inno Setup": 384690,
@@ -1296,9 +1275,9 @@
       "8560030": "pwang347",
       "41454397": "bryanchen-d",
       "31675041": "andreamah",
+      "23744935": "SimonSiefke",
       "201316543": "eli-w-king",
       "4674940": "kieferrm",
-      "23744935": "SimonSiefke",
       "67761731": "kycutler",
       "2239563": "michelkaporin",
       "465069": "dstorey",
@@ -1318,8 +1297,8 @@
       "11915034": "rwoll",
       "1588988": "jruales",
       "60238438": "cwebster-99",
-      "13241824": "Lixire",
       "75954805": "federicobrancasi",
+      "13241824": "Lixire",
       "26030610": "eleanorjboyd",
       "11839736": "bgashler1",
       "3840081": "karthiknadig",
