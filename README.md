@@ -24,7 +24,7 @@
 | [JavaScript](https://github.com/search?q=user:Sergiooo0+language:JavaScript) | 1.1 MB | 0.42% |
 | [HTML](https://github.com/search?q=user:Sergiooo0+language:HTML) | 705.1 kB | 0.26% |
 | [Inno Setup](https://github.com/search?q=user:Sergiooo0+language:Inno Setup) | 375.7 kB | 0.14% |
-| [Shell](https://github.com/search?q=user:Sergiooo0+language:Shell) | 343.4 kB | 0.13% |
+| [Shell](https://github.com/search?q=user:Sergiooo0+language:Shell) | 343.5 kB | 0.13% |
 | [Java](https://github.com/search?q=user:Sergiooo0+language:Java) | 298.0 kB | 0.11% |
 | [Scilab](https://github.com/search?q=user:Sergiooo0+language:Scilab) | 198.1 kB | 0.07% |
 | [PowerShell](https://github.com/search?q=user:Sergiooo0+language:PowerShell) | 160.7 kB | 0.06% |
@@ -72,7 +72,7 @@
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [Sergiooo0](https://github.com/Sergiooo0/Sergiooo0) | 318 |
+| [Sergiooo0](https://github.com/Sergiooo0/Sergiooo0) | 319 |
 | [PIC-java-components](https://github.com/Sergiooo0/PIC-java-components) | 56 |
 | [PIC-python-components](https://github.com/Sergiooo0/PIC-python-components) | 44 |
 | [PIC-book-exercises](https://github.com/Sergiooo0/PIC-book-exercises) | 33 |
@@ -95,7 +95,7 @@
 | [pyslam](https://github.com/Sergiooo0/pyslam) | 1 |
 | [ultralytics](https://github.com/Sergiooo0/ultralytics) | 0 |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 0 |
-| Total | 664 |
+| Total | 665 |
 
 ## Collaborators
 
